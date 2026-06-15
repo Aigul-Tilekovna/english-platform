@@ -1,0 +1,21 @@
+.page-container {
+  min-height: 100vh;
+  background: #fffaf0;
+  padding: 60px 0;
+}
+
+.page-title {
+  text-align: center;
+  font-size: 3.2rem;
+  color: #ff69b4;
+  margin-bottom: 60px;
+}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 45px;
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 0 80px;
+}

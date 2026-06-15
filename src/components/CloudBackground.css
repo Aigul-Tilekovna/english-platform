@@ -1,0 +1,19 @@
+.clouds {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: linear-gradient(to bottom, #87CEEB, #E0F7FA);
+  z-index: -1;
+  overflow: hidden;
+}
+.clouds::before {
+  content: "";
+  position: absolute;
+  background: white;
+  border-radius: 50%;
+  opacity: 0.8;
+  animation: float 25s infinite linear;
+}
+@keyframes float {
+  0% { transform: translateX(-100vw) translateY(0); }
+  100% { transform: translateX(100vw) translateY(50vh); }
+}

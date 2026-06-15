@@ -1,4 +1,3 @@
-// src/data/fruits.js
 export const fruitsData = [
   { en: "Apple", kg: "Алма" },
   { en: "Banana", kg: "Банан" },

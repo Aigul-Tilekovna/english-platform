@@ -1,4 +1,3 @@
-// src/data/colors.js
 export const colorsData = [
   { en: "Red", kg: "Кызыл" },
   { en: "Blue", kg: "Көк" },
