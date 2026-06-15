@@ -6,6 +6,7 @@ import HomePage from "./pages/HomePage";
 import LevelsPage from "./pages/LevelsPage";
 import LessonPage from "./pages/LessonPage";
 import AlphabetPage from "./pages/AlphabetPage";
+import QRPage from "./pages/QRPage";
 
 export default function App() {
   const location = useLocation();
@@ -21,6 +22,7 @@ export default function App() {
           <Route path="/levels" element={<LevelsPage />} />
           <Route path="/lesson/:id" element={<LessonPage />} />
           <Route path="/alphabet" element={<AlphabetPage />} />
+          <Route path="/qr" element={<QRPage />} />
         </Routes>
       </AnimatePresence>
     </>
