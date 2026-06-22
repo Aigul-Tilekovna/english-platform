@@ -40,3 +40,59 @@
 .read-the-docs {
   color: #888;
 }
+/* ==================== ХОРОШАЯ МОБИЛЬНАЯ ВЕРСИЯ ==================== */
+
+@media (max-width: 1024px) {
+  .categories-container {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 25px;
+    padding: 30px 20px;
+  }
+
+  .category-wrapper {
+    width: 100%;
+  }
+
+  .flip-card {
+    width: 100%;
+    max-width: 175px;
+    height: 220px;
+    margin: 0 auto;
+  }
+
+  .cards-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 25px;
+    padding: 30px 20px;
+  }
+
+  .modal-content {
+    width: 95%;
+    margin: 15px;
+    padding: 25px 20px;
+  }
+
+  .page-title {
+    font-size: 2.6rem;
+  }
+}
+
+/* Для очень маленьких телефонов */
+@media (max-width: 480px) {
+  .flip-card {
+    max-width: 160px;
+    height: 200px;
+  }
+
+  .front h2, .back h2 {
+    font-size: 2.1rem;
+  }
+
+  .front p, .back p {
+    font-size: 1.25rem;
+  }
+
+  .fruit-emoji {
+    font-size: 5.8rem;
+  }
+}
